@@ -3,7 +3,7 @@
 <display-name lang="en">Premier League Replays</display-name>
 <icon src="https://archive.org/download/Barnsley_202309/Barnsley.jpg"/>
 </channel>
-<programme start="20260130000000 +0000" stop="20280730215959 +0000" channel="Premier League Teams 2025/2026">
+<programme start="20260130000000 +0000" stop="20280730215959 +0000" channel="Premier League Replays">
 <title lang="en">Premier League Replays</title>
 <desc lang="en">Full Match Replays Of Your Favourite Teams</desc>
 </programme>
